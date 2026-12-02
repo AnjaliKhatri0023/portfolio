@@ -791,5 +791,7 @@ footer {
 
 
 .next-heading {
+    display: block;
+    clear: both;
     margin-top: 30px;
 }
