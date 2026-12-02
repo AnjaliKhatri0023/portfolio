@@ -790,8 +790,26 @@ footer {
 }
 
 
-.next-heading {
-    display: block;
-    clear: both;
-    margin-top: 30px;
+
+.skill-category {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skill-category h3 {
+    margin: 0;
+    min-width: 145px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list span {
+    display: inline-block;
 }
