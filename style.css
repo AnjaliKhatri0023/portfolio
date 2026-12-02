@@ -276,27 +276,6 @@ header {
     border-radius: 20px;
 }
 
-/* 7. Skills */
-
-.skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.skills-list span {
-    padding: 10px 17px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    border-radius: 8px;
-    color: var(--muted);
-    transition: 0.3s;
-}
-
-.skills-list span:hover {
-    color: var(--accent);
-    border-color: var(--accent);
-}
 
 /* 8. Experience */
 
@@ -791,25 +770,65 @@ footer {
 
 
 
-.skill-category {
+
+/* Technical Skills Section */
+.skills-section {
+    padding: 70px 0;
+    width: 100%;
+}
+
+.skills-container {
+    max-width: 1065px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.skills-container h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--text-color, #17233c);
+}
+
+.skill-row {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: 15px;
-    margin-top: 25px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
 }
 
-.skill-category h3 {
+.skill-row h3 {
+    font-size: 1.05rem;
+    min-width: 175px;
     margin: 0;
-    min-width: 145px;
+    color: var(--text-color, #17233c);
 }
 
-.skill-list {
+.skill-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
 }
 
-.skill-list span {
+.skill-tags span {
+    padding: 12px 18px;
+    border: 1px solid #dce1ea;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #53647e;
+    font-size: 0.95rem;
     display: inline-block;
 }
+
+@media (max-width: 600px) {
+    .skill-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .skills-container h2 {
+        font-size: 1.7rem;
+    }
+}
+
