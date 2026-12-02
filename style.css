@@ -832,3 +832,16 @@ footer {
     }
 }
 
+
+
+
+.skills-section {
+    background: yellow !important;
+    padding: 70px 0 !important;
+}
+
+.skills-container {
+    max-width: 1065px !important;
+    width: 90% !important;
+    margin: 0 auto !important;
+}
